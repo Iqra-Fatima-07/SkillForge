@@ -1,127 +1,260 @@
+<!-- ========================================================= -->
+<!--                    SKILLFORGE AI                          -->
+<!-- ========================================================= -->
+
 <div align="center">
-  <img src="https://img.icons8.com/fluency/256/artificial-intelligence.png" width="120" alt="SkillForge AI Logo">
 
-  <h1>🧠 SkillForge — Skill Gap Analyzer</h1>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1026,50:1B2A49,100:3A86FF&height=240&section=header&text=SkillForge%20AI&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38"/>
 
-  <p><strong>Next-Generation AI Career & Skill Progression Ecosystem</strong></p>
+<br/>
 
-  <p>
-    <a href="https://nextjs.org/"><img src="https://img.shields.io/badge/Frontend-Next.js-black?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" /></a>
-    <a href="https://fastapi.tiangolo.com/"><img src="https://img.shields.io/badge/Backend-FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" /></a>
-    <a href="https://groq.com/"><img src="https://img.shields.io/badge/AI_Engine-Groq_Llama_3.3-f55036?style=for-the-badge" alt="Groq AI" /></a>
-    <a href="https://firebase.google.com/"><img src="https://img.shields.io/badge/Auth-Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=white" alt="Firebase" /></a>
-    <a href="https://www.netlify.com/"><img src="https://img.shields.io/badge/Deployed_on-Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Netlify" /></a>
-  </p>
+<img src="https://cdn-icons-png.flaticon.com/512/2103/2103832.png" width="130" alt="SkillForge AI Logo">
 
-  <br/>
+<h1>🧠 SkillForge — Skill Gap Analyzer</h1>
 
-  > **Bridge the gap between where you are and where you want to be — powered by AI.**
+<p><strong>Next-Generation AI Career & Skill Progression Ecosystem</strong></p>
+
+<p>
+  <a href="https://nextjs.org/">
+    <img src="https://img.shields.io/badge/Frontend-Next.js-black?style=for-the-badge&logo=next.js&logoColor=white" />
+  </a>
+
+  <a href="https://fastapi.tiangolo.com/">
+    <img src="https://img.shields.io/badge/Backend-FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+  </a>
+
+  <a href="https://groq.com/">
+    <img src="https://img.shields.io/badge/AI_Engine-Groq_Llama_3.3-f55036?style=for-the-badge" />
+  </a>
+
+  <a href="https://firebase.google.com/">
+    <img src="https://img.shields.io/badge/Auth-Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=white" />
+  </a>
+
+  <a href="https://www.netlify.com/">
+    <img src="https://img.shields.io/badge/Deployment-Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" />
+  </a>
+</p>
+
+<br/>
+
+### 🌐 Live Demo  
+https://skill-gap-analyze.netlify.app/
+
+> **Bridge the gap between where you are and where you want to be — powered by AI.**
 
 </div>
 
 ---
 
-## 📖 About SkillForge
+# 📚 Table of Contents
 
-**SkillForge** is a robust, enterprise-grade AI-powered web application designed to bridge the gap between a developer's current skill set and their dream job requirements. It eliminates the guesswork in career progression by providing a highly personalized, automated, and dynamic learning roadmap.
-
-Powered by the lightning-fast **Groq Llama 3.3 AI Model** and engineered with a modern **Next.js frontend**, SkillForge guarantees real-time, highly accurate curriculum generation while delivering a premium user experience with fluid UI animations.
-
-Whether you're a junior developer aiming for a senior role, a frontend engineer pivoting to full-stack, or a software engineer targeting ML engineering — SkillForge crafts a tailored learning journey **just for you**.
-
----
-
-## 🌟 Key Features & Ecosystem
-
-### 🤖 1. AI-Powered Gap Analysis
-- **Intelligent Profiling:** Cross-references your current skills with the latest industry demands for your exact target role.
-- **Precision Mapping:** Identifies distinct knowledge gaps, missing tech stacks, and necessary theoretical fundamentals.
-- **Contextual Understanding:** Adapts the difficulty and scope of the roadmap based on your existing seniority level.
-- **Sub-second Generation:** Groq's ultra-fast inference ensures roadmaps are generated in real-time with zero waiting.
-
-### 🗺️ 2. Dynamic Interactive Roadmaps
-- **Step-by-Step Curriculum:** Breaks down monumental learning tasks into digestible, daily or weekly modules.
-- **Visual Progress Tracking:** Interactive timeline components that visually reflect your upskilling journey.
-- **Adaptive Adjustments:** Allows users to mark nodes as complete, dynamically recalculating remaining effort.
-- **Priority Ordering:** Topics are ranked by importance and dependency, so you always learn in the right sequence.
-
-### 📹 3. Automated Resource Generation
-- **YouTube API Integration:** Automatically fetches the highest-rated, most relevant tutorials and crash courses for every generated topic.
-- **Curated Filtering:** Avoids outdated content by prioritizing modern, well-reviewed educational materials.
-- **In-App Viewing Engine:** Seamless video playback directly within the learning dashboard — no tab-switching needed.
-
-### 📊 4. User Dashboard & Analytics
-- **Macro Analytics:** Real-time dashboards monitoring completion percentages and remaining skill targets.
-- **Persistent State:** Cloud-synced state management allows users to pick up their learning journey exactly where they left off.
-- **Progress Visualization:** Charts and indicators to keep you motivated throughout the journey.
-
-### 🔐 5. Secure Authentication
-- **Google OAuth & GitHub OAuth** via Firebase — fast, frictionless, and secure.
-- No raw passwords. No unnecessary data collection.
-- Session persistence across devices.
+1. Project Overview  
+2. Core Features  
+3. AI-Powered Learning Ecosystem  
+4. System Architecture  
+5. User Journey Flow  
+6. Technical Stack  
+7. Project Structure  
+8. Security Posture  
+9. Installation & Local Setup  
+10. API Endpoints  
+11. Deployment  
+12. Contribution Guide  
+13. Disclaimer  
+14. Author & License  
 
 ---
 
-## 🛠️ Technical Architecture & Stack
+# 1. 🚀 Project Overview
 
-### Frontend Application
+SkillForge AI is an end-to-end AI-powered career progression ecosystem designed to help developers, students, and professionals identify skill gaps and generate personalized learning roadmaps.
 
-| Technology | Purpose |
-|---|---|
-| **Next.js (React)** | Server-side rendering, routing, and SEO optimization |
-| **Tailwind CSS** | Utility-first responsive styling |
-| **React Context + Hooks** | Lightweight, optimized global state management |
+The platform combines:
 
-### Backend Infrastructure
+- AI-driven gap analysis
+- Dynamic roadmap generation
+- Real-time progress tracking
+- YouTube resource aggregation
+- Secure authentication
+- Career intelligence analytics
 
-| Technology | Purpose |
-|---|---|
-| **FastAPI (Python)** | Asynchronous, high-performance REST API endpoints |
-| **Groq API (Llama-3.3-70b)** | Sub-second AI roadmap and curriculum generation |
-| **YouTube Data API v3** | Dynamic educational video resource fetching |
-| **Firebase Auth** | Secure Google & GitHub OAuth 2.0 authentication |
-| **Firebase Firestore** | Real-time NoSQL cloud database for user data |
-
-### Deployment
-
-| Service | Role |
-|---|---|
-| **Netlify** | Frontend deployment with global CDN |
-| **Render** | Backend API hosting |
-| **Firebase** | Auth + Database |
+SkillForge transforms scattered learning into a structured and optimized growth journey.
 
 ---
 
-## 🏗️ System Architecture
+# 2. 🌟 Core Features
 
+## 2.1 AI Skill Gap Analyzer
+
+- Analyze current skills
+- Compare against target job roles
+- Identify missing technologies
+- Detect theoretical knowledge gaps
+- Generate personalized recommendations
+
+---
+
+## 2.2 AI Roadmap Generator
+
+- Step-by-step learning paths
+- Weekly progression modules
+- Topic dependency mapping
+- Smart learning prioritization
+- Adaptive roadmap restructuring
+
+---
+
+## 2.3 Resource Recommendation Engine
+
+- YouTube API integration
+- Curated educational content
+- Topic-based learning resources
+- Updated and relevant tutorials
+- In-app learning support
+
+---
+
+## 2.4 Analytics Dashboard
+
+- Completion tracking
+- Progress visualization
+- Learning statistics
+- Remaining skill analysis
+- Personalized insights
+
+---
+
+## 2.5 Authentication System
+
+- Firebase Authentication
+- Google OAuth
+- GitHub OAuth
+- Session persistence
+- Secure cloud synchronization
+
+---
+
+# 3. 🧠 AI-Powered Learning Ecosystem
+
+## 3.1 Intelligent Career Mapping
+
+The AI engine analyzes:
+
+- Current technical stack
+- Experience level
+- Career goals
+- Industry expectations
+- Market demand trends
+
+and converts them into a fully personalized curriculum.
+
+---
+
+## 3.2 Dynamic Curriculum Generation
+
+The platform generates:
+
+1. Learning priorities
+2. Recommended technologies
+3. Weekly study plans
+4. Estimated completion timelines
+5. Practical project suggestions
+
+---
+
+## 3.3 Smart Educational Resource Aggregation
+
+Integrated YouTube APIs automatically fetch:
+
+- Best tutorials
+- Crash courses
+- Project-based learning videos
+- Interview preparation resources
+
+for every roadmap topic.
+
+---
+
+# 4. 🏗️ System Architecture
+
+```mermaid
+flowchart LR
+    A[User Browser] --> B[Next.js Frontend]
+    B --> C[FastAPI Backend]
+    C --> D[Groq AI Engine]
+    C --> E[YouTube API]
+    C --> F[Firebase Authentication]
+    C --> G[Firestore Database]
 ```
-┌─────────────────────────────────────────────────────────┐
-│                    USER BROWSER                         │
-│              Next.js Frontend (Netlify)                 │
-│            Tailwind CSS + Animated UI                   │
-└───────────────────────┬─────────────────────────────────┘
-                        │ HTTPS REST API
-                        ▼
-┌─────────────────────────────────────────────────────────┐
-│            FastAPI Backend (Render)                      │
-│  ┌──────────────────┐     ┌──────────────────────────┐  │
-│  │  Groq AI Engine  │     │  YouTube Data API v3     │  │
-│  │  Llama-3.3-70b   │     │  (Resource Aggregator)   │  │
-│  └──────────────────┘     └──────────────────────────┘  │
-└───────────────────────┬─────────────────────────────────┘
-                        │
-                        ▼
-┌─────────────────────────────────────────────────────────┐
-│                  Firebase Platform                      │
-│         Firebase Auth  │  Firestore Database            │
-└─────────────────────────────────────────────────────────┘
+
+---
+
+# 5. 🔄 User Journey Flow
+
+## 5.1 High-Level User Flow
+
+```mermaid
+flowchart TD
+    A[User Login] --> B[Skill Input]
+    B --> C[Target Role Selection]
+    C --> D[AI Skill Analysis]
+    D --> E[Roadmap Generation]
+    E --> F[Dashboard Tracking]
 ```
 
 ---
 
-## 📁 Project Structure
+## 5.2 AI Roadmap Flow
 
+```mermaid
+flowchart TD
+    A[Current Skills] --> B[AI Processing]
+    B --> C[Gap Detection]
+    C --> D[Priority Mapping]
+    D --> E[Roadmap Generation]
+    E --> F[Learning Resources]
 ```
+
+---
+
+# 6. ⚙️ Technical Stack
+
+## Frontend
+
+- Next.js
+- React
+- Tailwind CSS
+- TypeScript
+
+---
+
+## Backend
+
+- FastAPI
+- Python
+- Groq API
+- REST Architecture
+
+---
+
+## Database & Authentication
+
+- Firebase Authentication
+- Firestore Database
+
+---
+
+## Deployment
+
+- Netlify
+- Render
+
+---
+
+# 7. 📁 Project Structure
+
+```bash
 skill-gap-analyzer/
 │
 ├── frontend/                      # Next.js application
@@ -187,229 +320,206 @@ skill-gap-analyzer/
 
 ---
 
-## 🔒 Security Posture
+# 8. 🔒 Security Posture
 
-- **🔐 Encrypted Transmission:** All client-server communication is secured via HTTPS with authenticated API routes.
-- **🛡️ OAuth 2.0 Standards:** Strict implementation of GitHub and Google login via Firebase — no raw passwords ever touch the database.
-- **🔒 Data Silos:** Firestore Security Rules ensure users can only query and mutate their own roadmap data.
-- **✅ No Sensitive Storage:** No credit cards, no passwords, no PII beyond what OAuth providers supply.
+- 🔐 HTTPS-secured APIs
+- 🛡️ Firebase OAuth authentication
+- 🔒 Firestore security rules
+- ✅ Protected routes
+- ☁️ Secure cloud synchronization
+- 🚫 No raw password storage
 
 ---
 
-## ⚙️ Installation & Local Setup
+# 9. ⚡ Installation & Local Setup
 
-### Prerequisites
+## Prerequisites
 
 | Requirement | Version |
 |---|---|
 | Node.js | v18.0.0 or higher |
 | Python | v3.9+ |
 | npm / yarn | Latest stable |
-| Groq API Key | [Get it here](https://console.groq.com) |
-| YouTube Data API Key | [Google Cloud Console](https://console.cloud.google.com) |
-| Firebase Project | [Firebase Console](https://console.firebase.google.com) |
 
 ---
 
-### 🚀 Step-by-Step Setup
-
-#### 1. Clone the Repository
+## Clone Repository
 
 ```bash
-git clone https://github.com/yourusername/skill-gap-analyzer.git
-cd skill-gap-analyzer
+git clone https://github.com/Iqra-Fatima-07/SkillForge.git
+cd SkillForge
 ```
 
 ---
 
-#### 2. Backend Setup (FastAPI)
+## Frontend Setup
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Frontend runs on:
+
+```bash
+http://localhost:3000
+```
+
+---
+
+## Backend Setup
 
 ```bash
 cd backend
 
-# Create a virtual environment
-python -m venv venv
-source venv/bin/activate        # On Windows: venv\Scripts\activate
-
-# Install dependencies
 pip install -r requirements.txt
+
+uvicorn main:app --reload
 ```
 
-Create a `.env` file from the template:
+Backend runs on:
 
 ```bash
-cp .env.example .env
-# Then fill in your actual API keys
-```
-
-Start the FastAPI server:
-
-```bash
-uvicorn main:app --reload --port 8000
-```
-
-The backend will be live at: `https://skill-gap-analyzer-hp2q.onrender.com`
-API docs available at: `https://skill-gap-analyzer-hp2q.onrender.com/docs`
-
----
-
-#### 3. Frontend Setup (Next.js)
-
-```bash
-cd ../frontend
-
-# Install dependencies
-npm install
-```
-
-Create a `.env.local` file from the template:
-
-```bash
-cp .env.example .env.local
-# Then fill in your Firebase config and backend URL
-```
-
-Start the development server:
-
-```bash
-npm run dev
-```
-
-The frontend will be live at: `http://localhost:3000`
-
----
-
-#### 4. Firebase Configuration
-
-1. Go to [Firebase Console](https://console.firebase.google.com) and create a new project.
-2. Enable **Authentication** → Turn on **Google** and **GitHub** providers.
-3. Create a **Firestore Database** in production mode.
-4. Add the following Firestore Security Rules:
-
-```javascript
-rules_version = '2';
-service cloud.firestore {
-  match /databases/{database}/documents {
-    match /users/{userId}/{document=**} {
-      allow read, write: if request.auth != null && request.auth.uid == userId;
-    }
-  }
-}
+http://localhost:8000
 ```
 
 ---
 
-## 🔌 API Endpoints
+## Environment Variables
+
+### Backend `.env`
+
+```env
+GROQ_API_KEY=your_key
+YOUTUBE_API_KEY=your_key
+```
+
+---
+
+### Frontend `.env.local`
+
+```env
+NEXT_PUBLIC_FIREBASE_API_KEY=your_key
+NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN=your_domain
+NEXT_PUBLIC_FIREBASE_PROJECT_ID=your_project
+NEXT_PUBLIC_BACKEND_URL=http://localhost:8000
+```
+
+---
+
+# 10. 🔌 API Endpoints
 
 | Method | Endpoint | Description |
-|--------|----------|-------------|
-| `GET` | `/job-roles` | Get available job roles |
-| `POST` | `/analyze-skills` | Submit skills + target role → get AI analysis |
-| `POST` | `/roadmap` | Generate a learning roadmap |
-| `GET` | `/youtube-resources` | Fetch YouTube resources for a topic |
-| `GET` | `/dashboard` | Get dashboard analytics |
+|---|---|---|
+| POST | /analyze-skills | AI gap analysis |
+| POST | /roadmap | Generate roadmap |
+| GET | /dashboard | Dashboard analytics |
+| GET | /youtube-resources | Fetch learning resources |
 
-### Example Request — Analyze Skills
+---
 
-```json
-POST /analyze-skills
-{
-  "current_skills": ["HTML", "CSS", "JavaScript", "React"],
-  "target_role": "Full Stack Engineer",
-  "experience_level": "junior"
-}
+# 11. 🚀 Deployment
+
+## Frontend Deployment
+
+- Netlify
+
+---
+
+## Backend Deployment
+
+- Render
+
+---
+
+## Authentication & Database
+
+- Firebase
+
+---
+
+# 12. 🤝 Contribution Guide
+
+## Commit Structure
+
+```bash
+type(scope): short description
 ```
 
-### Example Response
+Examples:
 
-```json
-{
-  "gap_analysis": "You are missing backend, database, and DevOps fundamentals...",
-  "roadmap": [
-    {
-      "week": 1,
-      "topic": "Node.js & Express",
-      "priority": "high",
-      "estimated_hours": 10
-    },
-    {
-      "week": 2,
-      "topic": "PostgreSQL & SQL Fundamentals",
-      "priority": "high",
-      "estimated_hours": 8
-    }
-  ],
-  "total_estimated_weeks": 12
-}
+```bash
+feat(ai): add roadmap optimization
+fix(auth): resolve login persistence issue
+docs(readme): improve documentation
 ```
 
 ---
 
-## 🚀 Deployment
+## Branch Naming Convention
 
-### Frontend (Netlify)
-
-1. Connect your GitHub repository to [Netlify](https://app.netlify.com).
-2. Set the **Base directory** to `frontend`.
-3. Build command: `npm run build`
-4. Publish directory: `.next`
-5. Install the **@netlify/plugin-nextjs** plugin (already configured in `netlify.toml`).
-6. Set all `NEXT_PUBLIC_*` environment variables in the Netlify dashboard.
-
-### Backend (Render)
-
-1. Connect your GitHub repository to [Render](https://render.com).
-2. Create a new **Web Service**.
-3. Set the **Root directory** to `backend`.
-4. Build command: `pip install -r requirements.txt`
-5. Start command: `uvicorn main:app --host 0.0.0.0 --port $PORT`
-6. Set `GROQ_API_KEY` and `YOUTUBE_API_KEY` as environment variables.
+```bash
+feature/roadmap-engine
+feature/dashboard-ui
+fix/firebase-auth
+refactor/backend-cleanup
+```
 
 ---
 
-## 🤝 Contributing
+## Pull Request Format
 
-Contributions are welcome and appreciated! Here's how to get involved:
-
-1. **Fork** the repository
-2. **Create** a feature branch: `git checkout -b feature/your-feature-name`
-3. **Commit** your changes: `git commit -m "feat: add your feature description"`
-4. **Push** to the branch: `git push origin feature/your-feature-name`
-5. **Open** a Pull Request
-
-Please follow [Conventional Commits](https://www.conventionalcommits.org/) for commit messages.
+- Description of changes
+- Screenshots if UI changes
+- Testing instructions
+- Related issue references
 
 ---
 
-## 🐛 Bug Reports & Feature Requests
+# 13. ⚠️ Disclaimer
 
-Found a bug or have a feature idea? [Open an issue](https://github.com/yourusername/skill-gap-analyzer/issues) with:
+SkillForge AI provides educational and career guidance assistance only.
 
-- A clear, descriptive title
-- Steps to reproduce (for bugs)
-- Expected vs actual behavior
-- Screenshots if applicable
+Generated roadmaps and recommendations are AI-assisted suggestions and should be combined with practical industry experience and mentorship.
 
 ---
 
+# 14. 👨‍💻 Author & License
+
+## Author
+
+Iqra Fatima  
+AI Engineer | Full-Stack Developer | AI Systems Builder
+
+GitHub Profile:  
+https://github.com/Iqra-Fatima-07
+
+Project Repository:  
+https://github.com/Iqra-Fatima-07/SkillForge
+
 ---
 
-## 🙏 Acknowledgements
+## License
 
-- [Groq](https://groq.com/) — for blazing-fast LLM inference
-- [Meta AI](https://ai.meta.com/) — for the Llama 3.3 model
-- [Netlify](https://www.netlify.com/) — for seamless frontend deployment
-- [Firebase](https://firebase.google.com/) — for auth and database infrastructure
-- [YouTube Data API](https://developers.google.com/youtube/v3) — for educational resource aggregation
+This project is licensed under the MIT License.
+
+Copyright (c) 2026 Iqra Fatima
+
+Permission is hereby granted, free of charge, to any person obtaining a copy  
+of this software and associated documentation files (the "Software"), to deal  
+in the Software without restriction.
+
+The Software is provided "AS IS", without warranty of any kind.
 
 ---
 
 <div align="center">
 
-  **Built with ❤️ to help developers level up their careers**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3A86FF,50:1B2A49,100:0B1026&height=140&section=footer"/>
 
-  <br/>
+<br/>
 
-  **⭐ this repo** if SkillForge helped you on your learning journey!
+### ⭐ If you found SkillForge useful, consider starring the repository!
 
 </div>
